@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Hajar Moubhale Rafik</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/estilo.css">
+</head>
+<body>
+
+    <div class="cv-page">
+        <!-- Formas orgánicas SVG de fondo -->
+        <svg class="bg-shapes" viewBox="0 0 794 1123" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <!-- Panel izquierdo lavanda -->
+            <path d="M 0,0 L 315,0 C 330,140 270,220 265,340 C 260,470 325,580 300,760 C 280,900 320,1020 295,1123 L 0,1123 Z" fill="#dfd5e8"/>
+            
+            <!-- Ola superior derecha lavanda -->
+            <path d="M 270,0 L 794,0 L 794,205 C 710,235 630,175 530,185 C 430,195 360,245 270,210 Z" fill="#dfd5e8"/>
+            
+            <!-- Mancha superior izquierda morado oscuro (detrás de la foto) -->
+            <path d="M 0,0 L 295,0 C 310,75 285,155 245,215 C 195,285 95,275 0,335 Z" fill="#5e2a63"/>
+            
+            <!-- Mancha inferior derecha morado oscuro -->
+            <path d="M 794,940 C 710,945 645,980 615,1035 C 590,1080 595,1105 605,1123 L 794,1123 Z" fill="#5e2a63"/>
+            
+            <!-- Garabato lineal superior derecho -->
+            <path d="M 794,255 C 755,255 725,275 725,305 C 725,335 760,340 755,375 C 750,410 720,415 735,445 C 748,470 775,455 794,450" fill="none" stroke="#9d83ab" stroke-width="6" stroke-linecap="round"/>
+            
+            <!-- Garabato lineal inferior izquierdo -->
+            <path d="M 45,1123 C 40,1085 65,1055 95,1060 C 125,1065 110,1015 135,990 C 160,965 190,995 180,1025 C 170,1055 225,1065 265,1080 C 295,1090 305,1108 308,1123" fill="none" stroke="#9d83ab" stroke-width="6" stroke-linecap="round"/>
+        </svg>
+
+        <!-- Contenido principal en dos columnas -->
+        <div class="cv-content">
+            
+            <!-- COLUMNA IZQUIERDA -->
+            <aside class="left-column">
+                <!-- Contenedor de Foto Circular (haz clic para subir tu foto) -->
+                <div class="photo-wrapper" title="Haz clic para seleccionar tu foto">
+                    <input type="file" id="photoInput" accept="image/*" hidden>
+                    <label for="photoInput" class="photo-circle" id="photoPreview">
+                        <span class="photo-placeholder">
+                            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="#5e2a63" stroke-width="2">
+                                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/>
+                                <circle cx="12" cy="13" r="4"/>
+                            </svg>
+                            <span>Subir foto</span>
+                        </span>
+                    </label>
+                </div>
+
+                <!-- Datos adicionales rápidos -->
+                <div class="personal-meta">
+                    <p>Carné de conducir B y vehículo propio</p>
+                    <p>Disponibilidad inmediata</p>
+                </div>
+
+                <!-- CONTACTO -->
+                <section class="left-section">
+                    <h2 class="section-title">
+                        <svg class="icon-title" viewBox="0 0 24 24" fill="#5e2a63">
+                            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+                        </svg>
+                        CONTACTO
+                    </h2>
+                    <ul class="contact-list">
+                        <li>
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1-9.4 0-17-7.6-17-17 0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1L6.6 10.8z"/></svg>
+                            </span>
+                            <span>642 629 299</span>
+                        </li>
+                        <li>
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="#fff"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                            </span>
+                            <span>hajarmoubhale@gmail.com</span>
+                        </li>
+                        <li>
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.3 2.8.1 3.2.8.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+                            </span>
+                            <span>github.com/hajarMoubhale-developer</span>
+                        </li>
+                        <li>
+                            <span class="contact-badge">
+                                <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2C8.1 2 5 5.1 5 9c0 5.2 7 13 7 13s7-7.8 7-13c0-3.9-3.1-7-7-7zm0 9.5c-1.4 0-2.5-1.1-2.5-2.5S10.6 6.5 12 6.5s2.5 1.1 2.5 2.5-1.1 2.5-2.5 2.5z"/></svg>
+                            </span>
+                            <span>Madrid, España</span>
+                        </li>
+                    </ul>
+                </section>
+
+                <!-- IDIOMAS -->
+                <section class="left-section">
+                    <h2 class="section-title">
+                        <svg class="icon-title" viewBox="0 0 24 24" fill="none" stroke="#5e2a63" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <line x1="2" y1="12" x2="22" y2="12"/>
+                            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
+                        </svg>
+                        IDIOMAS
+                    </h2>
+                    <ul class="simple-list">
+                        <li>Español: Nativo / Bilingüe</li>
+                        <li>Árabe: Nativo / Bilingüe</li>
+                        <li>Inglés: Básico A2</li>
+                    </ul>
+                </section>
+
+                <!-- HABILIDADES -->
+                <section class="left-section">
+                    <h2 class="section-title">
+                        <svg class="icon-title" viewBox="0 0 24 24" fill="none" stroke="#5e2a63" stroke-width="1.8">
+                            <path d="M9.5 2A2.5 2.5 0 0 1 12 4.5v15a2.5 2.5 0 0 1-4.96.44 2.5 2.5 0 0 1-2.96-3.08 3 3 0 0 1-.34-5.58 2.5 2.5 0 0 1 1.32-4.24 2.5 2.5 0 0 1 4.44-2.54Z"/>
+                            <path d="M14.5 2A2.5 2.5 0 0 0 12 4.5v15a2.5 2.5 0 0 0 4.96.44 2.5 2.5 0 0 0 2.96-3.08 3 3 0 0 0 .34-5.58 2.5 2.5 0 0 0-1.32-4.24 2.5 2.5 0 0 0-4.44-2.54Z"/>
+                        </svg>
+                        HABILIDADES
+                    </h2>
+                    <ul class="bullet-list">
+                        <li>PHP, Java y Python</li>
+                        <li>HTML5, CSS3 y AJAX</li>
+                        <li>MySQL y phpMyAdmin</li>
+                        <li>WordPress (desarrollo y soporte)</li>
+                        <li>Control de versiones (Git / GitHub)</li>
+                        <li>Diagramas UML</li>
+                        <li>Resolución de problemas y depuración</li>
+                        <li>Trabajo en equipo y aprendizaje rápido</li>
+                    </ul>
+                </section>
+            </aside>
+
+            <!-- COLUMNA DERECHA -->
+            <main class="right-column">
+                <!-- CABECERA NOMBRE Y PUESTO -->
+                <header class="cv-header">
+                    <h1>HAJAR MOUBHALE RAFIK</h1>
+                    <p class="subtitle">DESARROLLADORA DE APLICACIONES WEB</p>
+                </header>
+
+                <!-- SOBRE MÍ -->
+                <section class="right-section">
+                    <h2 class="section-title">SOBRE MÍ</h2>
+                    <p class="about-text">
+                        Desarrolladora de Aplicaciones Web con formación en desarrollo frontend y backend, gestión de bases de datos relacionales y administración de entornos WordPress. Cuento con experiencia previa en mantenimiento evolutivo de sitios web, implementación de nuevas funcionalidades y corrección de errores. Me considero una persona resolutiva, comprometida, con facilidad para trabajar en equipo y en constante aprendizaje.
+                    </p>
+                </section>
+
+                <!-- FORMACIÓN ACADÉMICA -->
+                <section class="right-section">
+                    <h2 class="section-title">
+                        <svg class="icon-title" viewBox="0 0 24 24" fill="#5e2a63">
+                            <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6l2-1.09V17h2V9L12 3zm6.82 6L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                        </svg>
+                        FORMACIÓN ACADÉMICA
+                    </h2>
+
+                    <div class="item-block">
+                        <h3>IES VISTA ALEGRE</h3>
+                        <p class="item-role">Técnico Superior en Desarrollo de Aplicaciones Web (DAW)</p>
+                        <p class="item-date">En curso</p>
+                        <ul class="item-bullets">
+                            <li>Desarrollo web entorno cliente y servidor, bases de datos y diseño de interfaces.</li>
+                        </ul>
+                    </div>
+
+                    <div class="item-block">
+                        <h3>IES CIUDAD DE LOS ÁNGELES</h3>
+                        <p class="item-role">Bachillerato</p>
+                        <p class="item-date">Madrid</p>
+                    </div>
+                </section>
+
+                <!-- EXPERIENCIA -->
+                <section class="right-section">
+                    <h2 class="section-title">
+                        <svg class="icon-title" viewBox="0 0 24 24" fill="none" stroke="#5e2a63" stroke-width="2.3">
+                            <path d="M21 12a9 9 0 1 1-3-6.7L21 8"/>
+                            <polyline points="21 3 21 8 16 8"/>
+                        </svg>
+                        EXPERIENCIA
+                    </h2>
+
+                    <div class="item-block">
+                        <h3>DESARROLLADORA WEB WORDPRESS</h3>
+                        <p class="item-date">2026</p>
+                        <ul class="item-bullets">
+                            <li>Mantenimiento técnico, actualización y gestión integral de página web en WordPress.</li>
+                            <li>Implementación de nuevas funcionalidades y modificaciones de diseño.</li>
+                            <li>Detección y corrección de errores funcionales y visuales.</li>
+                        </ul>
+                    </div>
+                </section>
+            </main>
+
+        </div>
+    </div>
+
+    <!-- Script ligero para previsualizar tu foto al hacer clic en el círculo -->
+    <script>
+        const photoInput = document.getElementById('photoInput');
+        const photoPreview = document.getElementById('photoPreview');
+
+        photoInput.addEventListener('change', function (e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const reader = new FileReader();
+            reader.onload = function (event) {
+                photoPreview.style.backgroundImage = `url(${event.target.result})`;
+                photoPreview.classList.add('has-photo');
+            };
+            reader.readAsDataURL(file);
+        });
+    </script>
+</body>
+</html>

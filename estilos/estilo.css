@@ -1,0 +1,277 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --purple-dark: #5e2a63;
+    --purple-mid: #9d83ab;
+    --lavender-bg: #dfd5e8;
+    --text-dark: #2c2430;
+    --text-muted: #4a3f50;
+}
+
+body {
+    background-color: #e6e3e8;
+    font-family: 'Open Sans', sans-serif;
+    color: var(--text-dark);
+    display: flex;
+    justify-content: center;
+    padding: 25px 10px;
+}
+
+/* Hoja A4 exacta */
+.cv-page {
+    position: relative;
+    width: 794px;
+    min-height: 1123px;
+    background-color: #ffffff;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.16);
+    overflow: hidden;
+}
+
+.bg-shapes {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.cv-content {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    min-height: 1123px;
+}
+
+/* ================= COLUMNA IZQUIERDA ================= */
+.left-column {
+    padding: 48px 28px 60px 36px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Foto circular */
+.photo-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 42px;
+}
+
+.photo-circle {
+    width: 195px;
+    height: 195px;
+    border-radius: 50%;
+    background-color: #cbbba6;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+    overflow: hidden;
+}
+
+.photo-circle:hover {
+    transform: scale(1.02);
+}
+
+.photo-placeholder {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    color: var(--purple-dark);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.photo-circle.has-photo .photo-placeholder {
+    display: none;
+}
+
+/* Datos rápidos bajo la foto */
+.personal-meta {
+    margin-bottom: 24px;
+    font-size: 13px;
+    line-height: 1.65;
+    color: var(--text-dark);
+}
+
+.left-section {
+    margin-bottom: 26px;
+}
+
+.section-title {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--purple-dark);
+    letter-spacing: 0.4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.icon-title {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+}
+
+/* Lista de contacto con insignias */
+.contact-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.contact-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12.5px;
+    color: var(--text-dark);
+    word-break: break-word;
+}
+
+.contact-badge {
+    width: 22px;
+    height: 22px;
+    border-radius: 4px;
+    background-color: var(--purple-mid);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.contact-badge svg {
+    width: 13px;
+    height: 13px;
+}
+
+/* Listas de idiomas y habilidades */
+.simple-list {
+    list-style: none;
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.bullet-list {
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.68;
+}
+
+.bullet-list li::marker {
+    color: var(--purple-dark);
+}
+
+/* ================= COLUMNA DERECHA ================= */
+.right-column {
+    padding: 58px 46px 60px 38px;
+}
+
+.cv-header {
+    text-align: center;
+    margin-bottom: 68px;
+}
+
+.cv-header h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 31px;
+    font-weight: 800;
+    color: var(--purple-dark);
+    letter-spacing: 0.6px;
+    line-height: 1.15;
+    margin-bottom: 8px;
+}
+
+.cv-header .subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12.5px;
+    font-weight: 700;
+    color: var(--purple-dark);
+    letter-spacing: 0.7px;
+}
+
+.right-section {
+    margin-bottom: 34px;
+}
+
+.right-section .section-title {
+    font-size: 20px;
+    margin-bottom: 14px;
+}
+
+.about-text {
+    font-size: 13.5px;
+    line-height: 1.65;
+    color: var(--text-dark);
+}
+
+.item-block {
+    margin-bottom: 22px;
+}
+
+.item-block h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14.5px;
+    font-weight: 800;
+    color: var(--purple-dark);
+    margin-bottom: 5px;
+}
+
+.item-role {
+    font-size: 13.5px;
+    color: var(--text-dark);
+    margin-bottom: 4px;
+}
+
+.item-date {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-bottom: 6px;
+}
+
+.item-bullets {
+    padding-left: 18px;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.item-bullets li::marker {
+    color: var(--purple-dark);
+}
+
+/* ================= MODO IMPRESIÓN / PDF ================= */
+@media print {
+    body {
+        background: none;
+        padding: 0;
+    }
+
+    .cv-page {
+        box-shadow: none;
+        width: 210mm;
+        height: 297mm;
+        min-height: 297mm;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    @page {
+        size: A4 portrait;
+        margin: 0;
+    }
+}
